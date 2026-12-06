@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Removed two illustrative upstream participant codes from README.md, corrected EthicsApprovals numero sign to U+2116 (№1), and noted verbatim upstream Y-BOCS subscale transcription in participants.json.
+
 1.0.0 2026-12-06
   - Initial BIDS-EEG conversion (binary IEEE_FLOAT_32 BrainVision, 31 OCD participants, 500 Hz 63-ch EEG + PPG + GSR with affective antisaccade and resting events) from Mendeley Data v1 (10.17632/mvyd3bgjv7.1).

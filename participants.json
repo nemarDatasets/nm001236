@@ -21,13 +21,13 @@
     "Description": "Clinical OCD symptom dimension(s) from General_info_OCD.xlsx, or healthy_control"
   },
   "ybocs_total": {
-    "Description": "Yale-Brown Obsessive Compulsive Scale (Y-BOCS) total score"
+    "Description": "Yale-Brown Obsessive Compulsive Scale (Y-BOCS) total score transcribed verbatim from the upstream metadata spreadsheet (note that ybocs_obsession + ybocs_compulsion differs from ybocs_total on several upstream rows)"
   },
   "ybocs_obsession": {
-    "Description": "Y-BOCS obsession subscale score"
+    "Description": "Y-BOCS obsession subscale score transcribed verbatim from the upstream metadata spreadsheet"
   },
   "ybocs_compulsion": {
-    "Description": "Y-BOCS compulsion subscale score"
+    "Description": "Y-BOCS compulsion subscale score transcribed verbatim from the upstream metadata spreadsheet"
   },
   "stai_anxiety": {
     "Description": "Spielberger State-Trait Anxiety Inventory (state anxiety) score"
