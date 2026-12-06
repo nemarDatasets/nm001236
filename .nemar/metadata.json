@@ -1,12 +1,48 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Raw data of the antisaccade task in patients with obsessive-compulsive disorder (EEG, eyetracking, vegetatics)",
+  "description": "Continuous 63-channel EEG at 500 Hz together with peripheral autonomic channels (finger pulse photoplethysmography and electrodermal conductance) recorded from 31 adult patients with obsessive-compulsive disorder performing an affective overlap antisaccade task. The task used neutral, positive and negative IAPS picture conditions, and most recordings include eyes-open/eyes-closed resting baselines. The data are a BIDS conversion of a Mendeley Data release, and a companion healthy volunteer cohort is deposited separately.",
+  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and Easycap actiCAP snap Ag/AgCl active electrodes in the extended 10-10 system, at 500 Hz with an online FCz reference and a 0.05-70 Hz hardware filter. Impedances were kept below 10 kOhm. Finger pulse (PPG) and galvanic skin response were recorded as vegetative channels. Participants completed two or three blocks of 100 antisaccade trials each (60 neutral, 20 positive, 20 negative). The blocks were merged per participant in BrainVision Analyzer.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Guzal Khayrullina": {},
     "Krystsina Liaukovich": {},
     "Galina Portnova": {},
     "Olga Martynova": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "antisaccade task"
+    },
+    {
+      "term": "Obsessive-Compulsive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009771"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "emotional stimuli"
+    },
+    {
+      "term": "autonomic nervous system"
+    },
+    {
+      "term": "photoplethysmography"
+    },
+    {
+      "term": "galvanic skin response"
+    },
+    {
+      "term": "IAPS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/mvyd3bgjv7.1",
@@ -16,12 +52,12 @@
     {
       "identifier": "10.1016/j.ijpsycho.2024.112475",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1016/j.ijpsycho.2023.08.009",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001236",
@@ -39,14 +75,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Raw data of the antisaccade task in patients with obsessive-compulsive disorder (EEG, eyetracking, vegetatics)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "7.38 GB (64 files)"
   ],
@@ -59,29 +92,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Continuous 63-channel EEG at 500 Hz, together with peripheral autonomic channels (finger pulse photoplethysmography and electrodermal conductance), recorded from 31 adult patients with obsessive-compulsive disorder performing an affective overlap antisaccade task. The task used neutral stimuli and positive and negative IAPS pictures. Most recordings also include eyes-open and eyes-closed resting baselines. The data were converted to BIDS from a Mendeley Data deposit, and demographic and clinical scores (Y-BOCS, STAI, BDI, BIS) are provided in participants.tsv.",
-  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and Easycap actiCAP active Ag/AgCl electrodes in the extended 10-10 layout. Sampling rate was 500 Hz, online reference was FCz, the online filter was 0.05-70 Hz, and impedances were below 10 kOhm. Finger pulse (PPG) and galvanic skin response were recorded with BP-BM-50 sensors. Each participant performed two or three blocks of 100 antisaccade trials (60 neutral, 20 positive IAPS, 20 negative IAPS). The blocks were merged into one continuous file, and 28 of 31 participants also have eyes-open/eyes-closed resting cycles at the start.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Obsessive-Compulsive Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009771"
-    },
-    {
-      "term": "antisaccade task"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "emotional stimuli"
-    },
-    {
-      "term": "autonomic measures"
-    }
-  ],
-  "source_hash": "661c1ccef6bb292f5ac4c86fdb593c5f05fec5bdb38c208c3e5036de7d1bf2af"
+  "source_hash": "9301ee76eeaf9f2522fcd131e246a4fc33536f39076fb11b834a936b776a1ec1"
 }
