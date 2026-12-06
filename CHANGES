@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG conversion (binary IEEE_FLOAT_32 BrainVision, 31 OCD participants, 500 Hz 63-ch EEG + PPG + GSR with affective antisaccade and resting events) from Mendeley Data v1 (10.17632/mvyd3bgjv7.1).

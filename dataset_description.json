@@ -1,0 +1,27 @@
+{
+  "Name": "Raw data of the antisaccade task in patients with obsessive-compulsive disorder (EEG, eyetracking, vegetatics)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Guzal Khayrullina",
+    "Krystsina Liaukovich",
+    "Galina Portnova",
+    "Olga Martynova"
+  ],
+  "EthicsApprovals": [
+    "The study was carried out in accordance with The Code of Ethics of the World Medical Association (Declaration of Helsinki) for experiments involving humans, and the Ethical committee of the Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences (IHNA & NPh RAS) approved the research protocols (N◦1 from 25.02.2021). Before the study, all participants provided written informed consent."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.ijpsycho.2024.112475",
+    "https://doi.org/10.1016/j.ijpsycho.2023.08.009"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/mvyd3bgjv7/1",
+      "DOI": "10.17632/mvyd3bgjv7.1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

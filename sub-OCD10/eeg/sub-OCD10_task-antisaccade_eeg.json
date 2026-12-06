@@ -1,0 +1,28 @@
+{
+  "TaskName": "antisaccade",
+  "TaskDescription": "Affective overlap antisaccade task (neutral white circle, positive IAPS picture, and negative IAPS picture central fixation stimuli; preceded in participants with includes_eyes_open_closed_baseline='yes' by two eyes-open/eyes-closed resting cycles merged upstream in BrainVision Analyzer 2.0).",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "actiCHamp Plus",
+  "CapManufacturer": "Easycap",
+  "CapManufacturersModelName": "actiCAP snap",
+  "EEGReference": "FCz",
+  "EEGPlacementScheme": "extended 10-10",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 500.0,
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffFrequencyHz": 0.05,
+      "HighCutoffFrequencyHz": 70.0
+    }
+  },
+  "RecordingType": "continuous",
+  "RecordingDuration": 1619.22,
+  "InstitutionName": "Institute of Higher Nervous Activity and Neurophysiology of the Russian Academy of Sciences"
+}

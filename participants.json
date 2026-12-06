@@ -1,0 +1,48 @@
+{
+  "age": {
+    "Description": "Participant age at the time of experiment",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "group": {
+    "Description": "Diagnostic cohort",
+    "Levels": {
+      "OCD": "Patient diagnosed with obsessive-compulsive disorder (ICD-10 F42)",
+      "control": "Healthy volunteer without psychiatric or neurological history"
+    }
+  },
+  "ocd_subtype": {
+    "Description": "Clinical OCD symptom dimension(s) from General_info_OCD.xlsx, or healthy_control"
+  },
+  "ybocs_total": {
+    "Description": "Yale-Brown Obsessive Compulsive Scale (Y-BOCS) total score"
+  },
+  "ybocs_obsession": {
+    "Description": "Y-BOCS obsession subscale score"
+  },
+  "ybocs_compulsion": {
+    "Description": "Y-BOCS compulsion subscale score"
+  },
+  "stai_anxiety": {
+    "Description": "Spielberger State-Trait Anxiety Inventory (state anxiety) score"
+  },
+  "bdi_depression": {
+    "Description": "Beck Depression Inventory (BDI) score"
+  },
+  "bis_impulsivity": {
+    "Description": "Barratt Impulsiveness Scale (BIS-11) score"
+  },
+  "includes_eyes_open_closed_baseline": {
+    "Description": "Whether the continuous recording contains eyes-open/eyes-closed resting markers (S 6 / S 7) prior to the antisaccade blocks",
+    "Levels": {
+      "yes": "Contains S 6 / S 7 eyes-open/eyes-closed resting markers",
+      "no": "Antisaccade task markers only"
+    }
+  }
+}
