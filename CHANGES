@@ -1,3 +1,6 @@
+1.0.2 2026-12-11
+  - Cure .gitattributes, metadata/SourceDatasets version, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+
 1.0.1 2026-12-06
   - Removed two illustrative upstream participant codes from README.md, corrected EthicsApprovals numero sign to U+2116 (№1), and noted verbatim upstream Y-BOCS subscale transcription in participants.json.
 
