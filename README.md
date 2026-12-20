@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001236-blue)](https://doi.org/10.82901/nemar.nm001236)
+
 # Raw data of the antisaccade task in patients with obsessive-compulsive disorder (EEG, eyetracking, vegetatics)
 
 ## Overview
