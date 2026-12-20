@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw data of the antisaccade task in patients with obsessive-compulsive disorder (EEG, eyetracking, vegetatics)",
-  "description": "This dataset contains continuous 500 Hz, 63-channel scalp EEG together with peripheral autonomic recordings (finger pulse photoplethysmography and galvanic skin response) from 31 adult patients with obsessive-compulsive disorder. Participants performed an affective overlap antisaccade task with neutral, positive and negative IAPS picture conditions. Most recordings also include eyes-open and eyes-closed resting baselines. The data were converted to BIDS from a version-pinned Mendeley Data deposit.",
-  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and Easycap actiCAP active Ag/AgCl electrodes in the extended 10-10 system. The sampling rate was 500 Hz, the online reference was FCz, the online hardware filter was 0.05-70 Hz, and impedances were below 10 kOhm. Finger pulse (PPG) and GSR were recorded with BP-BM-50 sensors. Two or three blocks of 100 antisaccade trials each (neutral, positive and negative IAPS stimuli) were merged into one continuous file per participant. Twenty-eight of the 31 participants also have eyes-open/eyes-closed resting cycles at the start of the file.",
+  "description": "This dataset contains continuous 63-channel scalp EEG at 500 Hz, together with finger photoplethysmography and galvanic skin response recordings, from 31 adult patients with obsessive-compulsive disorder performing an affective overlap antisaccade task. The task used neutral stimuli and positive and negative IAPS pictures. Most recordings also include eyes-open and eyes-closed resting baselines. Clinical and demographic variables (Y-BOCS, STAI, BDI, BIS) are provided in participants.tsv. The data were converted to BIDS from a Mendeley Data deposit.",
+  "methods_description": "EEG was recorded with a 64-channel Brain Products actiCHamp Plus amplifier and Easycap actiCAP active Ag/AgCl electrodes in the extended 10-10 system, at 500 Hz with an online FCz reference and a 0.05-70 Hz hardware filter. Finger pulse (PPG) and GSR were recorded with BP-BM-50 sensors. Participants completed two or three blocks of 100 affective overlap antisaccade trials each (neutral, positive IAPS and negative IAPS conditions), with eyes-open and eyes-closed resting cycles at the start in most participants.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,14 @@
       "term": "emotional stimuli"
     },
     {
-      "term": "galvanic skin response"
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
     },
     {
-      "term": "photoplethysmography"
+      "term": "Saccades",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012438"
     }
   ],
   "related_identifiers": [
@@ -84,7 +88,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "3e702621fd394da707c3ce3be133e830e13ca6582b6d31336e07982b38f5757d"
+  "source_hash": "3bca060b09700d2fb2c955e7119b1378a035b181b7533fba78e73dd5511734da"
 }
